@@ -1,0 +1,16 @@
+[
+  {"question": "What is your age?"},
+  {"question": "What is your favorite programming language?"},
+  {"question": "At what age did you start coding?"},
+  {"question": "What is your favorite coding project you've worked on?"},
+  {"question": "How do you stay updated with the latest programming trends?"},
+  {"question": "What is your go-to resource for learning new programming skills?"},
+  {"question": "What is your favorite algorithm or data structure and why?"},
+  {"question": "How do you approach debugging code?"},
+  {"question": "Do you prefer working in a team or solo when coding?"},
+  {"question": "How do you manage your time when working on coding projects?"},
+  {"question": "What is your favorite code editor or IDE and why?"},
+  {"question": "Do you have any coding mentors or role models? Who are they?"},
+  {"question": "What advice would you give to someone just starting to learn programming?"}
+  {"question": "How many hours do you code per week?"}
+]
